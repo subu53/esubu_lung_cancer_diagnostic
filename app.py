@@ -103,4 +103,5 @@ with col2:
 
 # --- FOOTER ---
 st.markdown("---")
+
 st.markdown("© 2026 Esubu Tech | KCA University Final Year Project")
